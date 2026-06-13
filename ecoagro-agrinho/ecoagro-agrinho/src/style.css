@@ -1,0 +1,250 @@
+/* Variáveis de Cores (Sem tons pretos) */
+:root {
+    --fundo-verde-claro: #e8f5e9;
+    --verde-principal: #2e7d32;
+    --verde-secundario: #4caf50;
+    --azul-texto: #00334e; /* Azul profundo no lugar do preto para leitura */
+    --azul-destaque: #005a8d;
+    --amarelo-vibrante: #ffd600;
+    --branco: #ffffff;
+}
+
+/* Reset Moderno */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--azul-texto);
+}
+
+body {
+    background-color: var(--fundo-verde-claro);
+    scroll-behavior: smooth;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--azul-destaque);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 90, 141, 0.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--branco);
+}
+
+.logo span {
+    color: var(--amarelo-vibrante);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: var(--amarelo-vibrante);
+}
+
+/* Seção Hero (Banner) */
+.hero {
+    background: linear-gradient(rgba(46, 125, 50, 0.7), rgba(0, 90, 141, 0.7)),
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80') center/cover;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    color: var(--amarelo-vibrante);
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    color: var(--branco);
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Botões Modernos */
+.btn-primary {
+    background-color: var(--amarelo-vibrante);
+    color: var(--azul-destaque);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: var(--branco);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 90, 141, 0.2);
+}
+
+/* Galeria com Grid */
+.gallery-section, .quiz-section, .contact-section {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-section h2, .quiz-section h2, .contact-section h2 {
+    font-size: 36px;
+    color: var(--verde-principal);
+    margin-bottom: 10px;
+}
+
+.gallery-section p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(46, 125, 50, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 20px;
+    color: var(--azul-destaque);
+    font-size: 20px;
+}
+
+/* Área Interativa (Quiz) */
+.quiz-container {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 90, 141, 0.1);
+    max-width: 700px;
+    margin: 40px auto 0;
+}
+
+#pergunta {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--azul-destaque);
+    margin-bottom: 30px;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-quiz {
+    background-color: var(--fundo-verde-claro);
+    color: var(--azul-texto);
+    border: 2px solid var(--verde-secundario);
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-quiz:hover {
+    background-color: var(--verde-secundario);
+    color: var(--branco);
+}
+
+#resultado-quiz {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Contato Moderno */
+.form-container {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 40px auto 0;
+    box-shadow: 0 10px 20px rgba(46, 125, 50, 0.1);
+}
+
+#form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid var(--fundo-verde-claro);
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: var(--fundo-verde-claro);
+    color: var(--azul-texto);
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--amarelo-vibrante);
+    outline: none;
+    background-color: var(--branco);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--verde-principal);
+    color: var(--amarelo-vibrante);
+    text-align: center;
+    padding: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
